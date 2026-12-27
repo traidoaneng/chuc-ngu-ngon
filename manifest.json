@@ -1,0 +1,10 @@
+{
+  "name": "Chúc Bạn Iu Ngủ Ngon",
+  "short_name": "Ngủ Ngon Nha",
+  "description": "Trang web chúc bạn iu ngủ thật ngon, mơ nhiều giấc mơ đẹp và ngủ thật sâu giấc.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#070812",
+  "theme_color": "#070812"
+}
